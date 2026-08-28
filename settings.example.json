@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:/Users/你的用户名/.claude/hooks/delivery-acceptance.js\"",
+            "shell": "bash",
+            "timeout": 30,
+            "statusMessage": "交付验收检查中…"
+          }
+        ]
+      }
+    ]
+  }
+}
